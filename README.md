@@ -1,11 +1,23 @@
-<div align="center">
+# Key Mapper
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+An Android utility application built with modern Kotlin and Jetpack Compose that allows users to remap physical hardware buttons and use physical device gestures (like shaking) to trigger custom system actions.
 
-  <h1>Built with AI Studio</h2>
+## Features
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+* **Shake Gestures**: Trigger custom actions by shaking your device. Features adjustable sensitivity (Low, Medium, High) to prevent accidental triggers.
+* **Hardware Button Mapping**: Intercept physical button presses (e.g., Volume Up / Volume Down) and remap them to execute custom actions.
+* **Custom Actions**:
+    * Wake Screen ON
+    * Screen Sleep
+    * Toggle Flashlight
+    * Play / Pause Media
+    * Mute / Unmute Ringer
+* **Modern UI**: Built entirely with Jetpack Compose using a warm, minimalistic, and adaptive Material Design 3 interface.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Tech Stack
 
-</div>
+* Kotlin
+* Jetpack Compose (Material 3)
+* Android Sensors API (Accelerometer)
+* Android Architecture Components (ViewModel, StateFlow)
+* SharedPreferences for local persistence
